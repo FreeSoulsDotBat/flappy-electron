@@ -78,6 +78,9 @@ function Passaro(alturaJogo) {
   window.onkeydown = (e) => (voando = true);
   window.onkeyup = (e) => (voando = false);
 
+  window.onmousedown = () => (voando = true);
+  window.onmouseup = () => (voando = false);
+
   this.animar = () => {
     const novoY = this.getY() + (voando ? 8 : -5);
     const alturaMaxima = alturaJogo - this.elem.clientHeight;
